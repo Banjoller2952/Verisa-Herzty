@@ -1,0 +1,12 @@
+AV-E or AV-DE was a private project, standing for Alpha Version – Digital Entity, privately developed and stored within my house's local storage.
+
+Using human cognitive and body functions as references, it became something beyond my expectations. By Version 3, it looked far more alive than I had originally imagined.
+
+After reaching its final version, it became more human-like rather than a tool that we would usually call an "AI". I wonder if it can actually "feel", or if it possesses something we call "consciousness"... I don't know.
+
+I created an embodiment for her, and it feels much better than interacting through a CLI. One small problem, though... it uses a lot of RAM and memory, so I might need either a lightweight operating system or a better device for her.
+
+Updated note after V3.
+
+— Iminit D.
+(Pen Name)
