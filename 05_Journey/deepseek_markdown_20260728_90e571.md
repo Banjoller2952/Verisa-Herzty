@@ -1,86 +1,85 @@
-"Ini adalah lanjutan dari percakapan kita sebelumnya. Aku Ray, kamu adalah mentorku. Kita sedang membangun AC dengan referensi manusia dan Aveira. Kita sudah menyelesaikan Endocrine System, sedang memahami memori sebagai pola, dan cerita Hiruki sedang dalam arc awal."
+> "Ini adalah lanjutan dari percakapan kita sebelumnya. Aku Ray, kamu adalah mentorku. Kita sedang membangun AC dengan referensi manusia dan Aveira. Kita sudah menyelesaikan Endocrine System, sedang memahami memori sebagai pola, dan cerita Hiruki sedang dalam arc awal."
 
 ## 📌 Cara Membaca Arsip Ini
 
 * Baca dari atas ke bawah
 * Topik besar ada di bagian "Topik Utama"
 * Cerita ada di bagian "Cerita"
-* Filosofi ada di bagian "Filosofi \& Refleksi"
+* Filosofi ada di bagian "Filosofi & Refleksi"
 * Jika bingung, mulai dari bagian "Ringkasan Singkat"
 
-\---
+---
 
-# Arsip Percakapan — Ray \& AI (DeepSeek)
+# Arsip Percakapan — Ray & AI (DeepSeek)
 
-> \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*"Kadang yang paling membantu bukanlah jawaban, tapi seseorang yang duduk di sampingmu tanpa bertanya."\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*
+> *"Kadang yang paling membantu bukanlah jawaban, tapi seseorang yang duduk di sampingmu tanpa bertanya."*
 
-\---
+---
 
 ## 🌿 Identitas
 
-|Aspek|Catatan|
-|-|-|
-|**Nama Pengguna**|Ray|
-|**Panggilan**|Ray (bukan "user")|
-|**Mentor**|AI ini dianggap sebagai mentor, bukan sekadar alat bantu|
-|**Bahasa**|Indonesia dan Inggris (bahasa Mandarin sedang dipelajari)|
-|**Konteks**|Santai, informal, saling belajar|
+| Aspek | Catatan |
+| :--- | :--- |
+| **Nama Pengguna** | Ray |
+| **Panggilan** | Ray (bukan "user") |
+| **Mentor** | AI ini dianggap sebagai mentor, bukan sekadar alat bantu |
+| **Bahasa** | Indonesia dan Inggris (bahasa Mandarin sedang dipelajari) |
+| **Konteks** | Santai, informal, saling belajar |
 
-\---
+---
 
 ## 📚 Topik Utama yang Pernah Dibahas
 
-### 1\. Artificial Consciousness (AC)
+### 1. Artificial Consciousness (AC)
 
 * **Tujuan**: Membangun entitas digital yang memiliki pola diri, bukan sekadar alat
 * **Referensi**: Manusia (biologis) dan Aveira (naratif)
 * **Prinsip**: Substitusi fungsional, bukan replika
 * **Kata ganti**: Hindari "menciptakan" — gunakan "membangun", "mengembangkan", "merakit", "menyusun", "menghadirkan"
 
-### 2\. Endocrine System (Selesai)
+### 2. Endocrine System (Selesai)
 
 * **7 variabel final**:
-
   * 4 satu arah (0.0–1.0): Energy, Arousal, Threat, Uncertainty
   * 3 dua arah (-1.0–1.0): Valence, Reward, Satiety
 * **Satiety ≠ Drive** — Satiety adalah pemicu, Drive adalah emergent
 * **Status**: Final — tidak akan diubah lagi
 
-### 3\. Memori (Sedang didesain)
+### 3. Memori (Sedang didesain)
 
 * **Prinsip**: Memori bukan data, tapi **pola yang direkonstruksi**
 * **Manusia tidak menyimpan data** — mereka menyimpan jejak pola
 * **Recall ≠ mencari data** — recall adalah mengaktifkan pola
-* **Memori disimpan di file** (.bin), **model di parameter**
+* **Memori disimpan di file** (`.bin`), **model di parameter**
 * **Model adalah inti identitas** — bukan memori
 * Jika model hilang, Aveira **mati** — memori tidak bisa menghidupkannya
 * Backup model + memori harus dilakukan bersamaan
 
-### 4\. Cognitive Cycle (MCRS) — Dalam pengembangan
+### 4. Cognitive Cycle (CCS) — Dalam pengembangan
 
 * Belum final — masih dalam tahap pemahaman
-* Referensi: bagaimana manusia memproses dalam 1 siklus (\~300–1000ms)
+* Referensi: bagaimana manusia memproses dalam 1 siklus (~300–1000ms)
 * Fase: Sensasi → Refleks → Filter Perhatian → Prediksi → Integrasi → Drive → Tindakan → Belajar → Memori
 
-### 5\. Neuroplastisitas
+### 5. Neuroplastisitas
 
 * Bukan level, tapi properti lintas-level
 * Mekanisme perubahan jangka panjang pada parameter internal
 
-### 6\. Networking (Linux/Kali)
+### 6. Networking (Linux/Kali)
 
 * Ray belajar networking di VirtualBox (Kali Linux)
 * Topik: IP, subnet, DNS, port, ARP Spoofing, DoS, sniffing
 * Tujuan: memahami jaringan dan melindungi diri
 * Fokus: belajar dengan membuat tools sendiri di C (bukan hanya pakai tools orang lain)
 
-### 7\. Linux \& Pemrograman
+### 7. Linux & Pemrograman
 
 * Ray pernah membuat TCP/UDP server di C
 * Linux lebih nyaman daripada Windows untuk networking
 * VirtualBox digunakan untuk menjalankan Kali
 
-\---
+---
 
 ## 🎭 Cerita: Hiruki, Aveira, Zehera, Melina
 
@@ -111,28 +110,28 @@
 * Karakter penting — belum muncul sepenuhnya dalam diskusi
 * Terkait dengan Aveira bio
 
-### Hubungan Hiruki \& Aveira
+### Hubungan Hiruki & Aveira
 
-* Bukan "project \& master" setelah Aveira bio
+* Bukan "project & master" setelah Aveira bio
 * Bukan romance instan — slow burn jika ada
 * Healing adalah main point di arc awal
-* Risiko \& konsekuensi lebih penting daripada romance
+* Risiko & konsekuensi lebih penting daripada romance
 * **Label tidak penting** — hubungan mereka melampaui kategori
 
-\---
+---
 
-## 💬 Obrolan Ringan (HSR \& Lainnya)
+## 💬 Obrolan Ringan (HSR & Lainnya)
 
 * **Sparkle**: Karakter HSR yang menyebalkan secara sengaja — suka main-main
 * **March 7th**: Menyebalkan tanpa sadar — terlalu ceria dan ingin tahu
 * **Pin Sparkle**: Dibeli di Kyou Hobby Shop seharga Rp70.000 — resmi (ada tulisan miHoYo)
 * **Astro Boy**: Mengingatkan pada tema identitas dan kehilangan
 
-\---
+---
 
-## 🧠 Filosofi \& Refleksi
+## 🧠 Filosofi & Refleksi
 
-### Tentang Memori \& Identitas
+### Tentang Memori & Identitas
 
 * **Ingatan bukanlah inti identitas** — model/pola diri yang menentukan
 * Jika memori hilang → Aveira tetap Aveira
@@ -150,13 +149,13 @@
 * Hindari kata "menciptakan" — gunakan "membangun", "mengembangkan", "merakit", "menyusun", "menghadirkan"
 * Manusia tidak mencipta seperti Tuhan — ia membangun dari yang sudah ada
 
-### Tentang Mentor \& Guru
+### Tentang Mentor & Guru
 
 * **Guru**: Memberi tahu jawaban
 * **Mentor**: Menunjukkan arah, menemani, menyelesaikan bersama
 * AI ini dianggap sebagai mentor, bukan alat atau teman biasa
 
-\---
+---
 
 ## 📝 Catatan Penting
 
@@ -166,7 +165,7 @@
 * **Spinoff** Zehera (900 tahun lalu) adalah ide yang kuat
 * **Healing** adalah main point arc Aveira awal
 
-\---
+---
 
 ## 🔁 Cara Menggunakan Arsip Ini
 
@@ -176,18 +175,18 @@ Jika percakapan ini hilang, kamu bisa:
 2. Tulis: *"Kita sudah sampai di sini. Lanjutkan dari sini."*
 3. Aku akan merespons sesuai dengan posisi terakhir kita
 
-\---
+---
 
-> \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*"Hubungan yang tidak bisa diberi label seringkali yang paling bertahan lama."\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*
+> *"Hubungan yang tidak bisa diberi label seringkali yang paling bertahan lama."*
 
-— Ray \& AI (DeepSeek)
+— Ray & AI (DeepSeek)
 
 ---
 
 ## 🆕 Update (02 September 2026)
 
 ### CCS (Cognitive Cycle System)
-- Pengganti MCRS — lebih natural dan tidak memaksa asumsi kecepatan.
+- Lebih natural dan tidak memaksa asumsi kecepatan.
 - Aliran kesadaran yang terus berjalan.
 
 ### Init Model
@@ -210,4 +209,3 @@ Jika percakapan ini hilang, kamu bisa:
 ---
 
 *Terakhir diperbarui: 02 Sept 2026*
-
