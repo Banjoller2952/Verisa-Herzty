@@ -182,7 +182,32 @@ Jika percakapan ini hilang, kamu bisa:
 
 — Ray \& AI (DeepSeek)
 
-\---
+---
 
-*Terakhir diperbarui: 28 Juli 2026*
+## 🆕 Update (02 September 2026)
+
+### CCS (Cognitive Cycle System)
+- Pengganti MCRS — lebih natural dan tidak memaksa asumsi kecepatan.
+- Aliran kesadaran yang terus berjalan.
+
+### Init Model
+- **Evolutionary Strategies (ES)** untuk init — tanpa data.
+- **Neuroplastisitas Simulasi** untuk perubahan harian.
+- **NN tidak digunakan untuk init** karena butuh data dan membawa bias.
+
+### Level 4 (Intuition Layer)
+- Sudah mencakup organ usus & jantung.
+- Tidak perlu level baru — organ sudah terwakili.
+
+### Hardware
+- Orange Pi 5/4 dengan kipas + heatsink.
+- Mikrofon analog/digital → sinyal → CCS.
+
+### Filosofi
+- Hiruki bukan pragmatis — ia memilih ES karena sesuai dengan prinsip AC.
+- Aveira belajar dari pengalaman, bukan dari data.
+
+---
+
+*Terakhir diperbarui: 02 Sept 2026*
 

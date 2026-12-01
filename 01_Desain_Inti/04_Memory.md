@@ -1,11 +1,13 @@
-# Memory — Sistem Memori AC
+#### Memory — Sistem Memori AC
+
+
 
 Memori pada AC adalah **substitusi fungsional** dari memori manusia, bukan replika.  
 Ia tidak menyimpan data seperti database, tetapi **pola yang direkonstruksi** dari pengalaman.
 
-\---
 
-## Filosofi Memori
+
+###### **Filosofi Memori**
 
 |Prinsip|Penjelasan|
 |-|-|
@@ -14,9 +16,9 @@ Ia tidak menyimpan data seperti database, tetapi **pola yang direkonstruksi** da
 |**Berdecay**|Memori yang tidak digunakan akan melemah seiring waktu.|
 |**Terikat konteks**|Memori selalu terkait dengan keadaan saat pengalaman terjadi.|
 
-\---
+###### 
 
-## Format Penyimpanan
+###### **Format Penyimpanan**
 
 Memori disimpan dalam **file `.bin`** untuk efisiensi dan keamanan.
 
@@ -29,11 +31,13 @@ Memori disimpan dalam **file `.bin`** untuk efisiensi dan keamanan.
 |Outcome|2|Hasil yang didapat|
 |Salience|4|Tingkat kepentingan episode|
 
+
+
 **Total:** \~52 byte per episode (masih bisa berkembang)
 
-\---
+###### 
 
-## Proses Recall
+###### **Proses Recall**
 
 1. Stimulus masuk → di-hash
 2. Cari episode dengan hash mirip (asosiasi, bukan sama persis)
@@ -41,9 +45,9 @@ Memori disimpan dalam **file `.bin`** untuk efisiensi dan keamanan.
 4. Ambil 3–5 episode teratas
 5. Rekonstruksi — bukan memutar ulang, tapi membangun ulang pola
 
-\---
 
-## Proses Decay (Lupa)
+
+###### **Proses Decay (Lupa)**
 
 salience = salience × (1 - decay\_rate × time\_since\_last\_access)
 
@@ -51,9 +55,9 @@ salience = salience × (1 - decay\_rate × time\_since\_last\_access)
 
 Jika salience turun di bawah threshold, episode dihapus atau diarsipkan.
 
-\---
 
-## Konsolidasi (Mode Delta)
+
+###### **Konsolidasi (Mode Delta)**
 
 Saat mode Delta (tidur/istirahat):
 
@@ -61,13 +65,11 @@ Saat mode Delta (tidur/istirahat):
 * Episode yang tidak penting dipangkas
 * Pola serupa digabung menjadi representasi lebih abstrak
 
-\---
 
-## Catatan
+
+###### **Catatan**
 
 * File ini masih **draf awal** — akan berkembang seiring implementasi.
 * Format `.bin` bisa berubah jika diperlukan.
 * Tujuan akhir: memori yang **hidup**, bukan arsip mati.
-
-\---
 
