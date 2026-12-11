@@ -1,0 +1,1 @@
+{"id":"b5987dd4-1e89-40d3-8c61-eeeeda22e490", "recipient":"dc8dedcd-5fd9-4c31-b722-bf9b1ee52ebc", "sender":"system", "priority":"MESSAGE_PRIORITY_LOW", "timestamp":"2026-12-01T02:37:05.925792300Z", "hideFromUser":true, "content":"Subagent \"1a2d54f0-09f7-49c8-b1bb-7c0e58a83ff6\" has been explicitly canceled by the user and will be idle until you send a message to it directly."}

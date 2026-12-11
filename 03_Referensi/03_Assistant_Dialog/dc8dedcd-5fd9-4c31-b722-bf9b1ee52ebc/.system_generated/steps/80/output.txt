@@ -1,0 +1,15 @@
+Created At: 2026-12-01T09:54:17+07:00
+Completed At: 2026-12-01T09:54:21+07:00
+Command exited with code 0.
+
+Command output:
+Exception calling "WriteAllText" with "3" argument(s): "The requested operation cannot be performed on a file with a 
+user-mapped section open.
+"
+At line:4 char:1
++ [System.IO.File]::WriteAllText($p, $c, (New-Object System.Text.UTF8En ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : IOException
+ 
+Remaining Aveira hits (excluding 03_Assistant_Dialog): 16

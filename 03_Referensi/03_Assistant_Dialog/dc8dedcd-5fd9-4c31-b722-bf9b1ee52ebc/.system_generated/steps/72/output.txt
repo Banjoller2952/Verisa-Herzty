@@ -1,0 +1,25 @@
+Created At: 2026-12-01T09:47:58+07:00
+Completed At: 2026-12-01T09:48:02+07:00
+Command exited with code 0.
+
+Command output:
+Remaining MCRS/MRCS hits in .md files: 0
+ M 01_Desain_Inti/01_Hierarki.md
+ D 01_Desain_Inti/01_MCRS/01_Idea.md
+ D 01_Desain_Inti/01_MCRS/02_V1_Architecture.md
+ D 01_Desain_Inti/01_MCRS/03_V2V3_Architecture.md
+ D 01_Desain_Inti/01_MCRS/04_Cognitive_Loop.md
+ M 01_Desain_Inti/02_Specification.md
+ M 01_Desain_Inti/03_Endocrine_System.md
+ M 01_Desain_Inti/04_Memory.md
+ M 02_Roadmap/01_Roadmap_to_The_End.md
+ M 02_Roadmap/02_Four_Cores.md
+ M 03_Referensi/01_Brain_Waves/01_Wave_Types.md
+ M 03_Referensi/01_Konsekuensi_Cara_Hidup.md
+ M 03_Referensi/02_Stereotip_Kognisi_Gender.md
+ M 03_Referensi/03_Human_vs_AC_Comparison.md
+ M 03_Referensi/04_Endodrine_Why.md
+ M 05_Journey/01_Note.md
+ M 05_Journey/deepseek_markdown_20260728_90e571.md
+?? 01_Desain_Inti/01_CCS/
+?? "03_Referensi/03_Assistant_Dialog/03_DeepSeek-folktales 3.txt"

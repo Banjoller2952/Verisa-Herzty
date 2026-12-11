@@ -1,0 +1,33 @@
+Created At: 2026-12-01T09:36:18+07:00
+Completed At: 2026-12-01T09:36:23+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                   Length
+--------                                                                                   ------
+D:\Shared\AC_Project\01_Desain_Inti\01_Hierarki.md                                           2713
+D:\Shared\AC_Project\01_Desain_Inti\02_Specification.md                                      2098
+D:\Shared\AC_Project\01_Desain_Inti\03_Endocrine_System.md                                   3878
+D:\Shared\AC_Project\01_Desain_Inti\04_Memory.md                                             1998
+D:\Shared\AC_Project\01_Desain_Inti\01_MCRS\01_Idea.md                                        546
+D:\Shared\AC_Project\01_Desain_Inti\01_MCRS\02_V1_Architecture.md                            7236
+D:\Shared\AC_Project\01_Desain_Inti\01_MCRS\03_V2V3_Architecture.md                          9873
+D:\Shared\AC_Project\01_Desain_Inti\01_MCRS\04_Cognitive_Loop.md                                0
+D:\Shared\AC_Project\02_Roadmap\01_Roadmap_to_The_End.md                                     2264
+D:\Shared\AC_Project\02_Roadmap\02_Four_Cores.md                                             3431
+D:\Shared\AC_Project\03_Referensi\01_Konsekuensi_Cara_Hidup.md                                296
+D:\Shared\AC_Project\03_Referensi\02_Stereotip_Kognisi_Gender.md                             1391
+D:\Shared\AC_Project\03_Referensi\03_Human_vs_AC_Comparison.md                               1803
+D:\Shared\AC_Project\03_Referensi\04_Endodrine_Why.md                                        4825
+D:\Shared\AC_Project\03_Referensi\01_Brain_Waves\01_Wave_Types.md                            1794
+D:\Shared\AC_Project\03_Referensi\02_Hiruki_Notes\01_About.txt                                839
+D:\Shared\AC_Project\03_Referensi\02_Hiruki_Notes\02_Lost_Sanity.txt                         1499
+D:\Shared\AC_Project\03_Referensi\03_Assistant_Dialog\01_DeepSeek-folktales 1.txt         3563368
+D:\Shared\AC_Project\03_Referensi\03_Assistant_Dialog\02_DeepSeek-folktales 2.txt          286162
+D:\Shared\AC_Project\03_Referensi\03_Assistant_Dialog\03.5_chat-Qwen-_folktales_ 3.5_.txt   87473
+D:\Shared\AC_Project\03_Referensi\03_Assistant_Dialog\03_DeepSeek-folktales 3.txt         2295686
+D:\Shared\AC_Project\05_Journey\01_Note.md                                                   7415
+D:\Shared\AC_Project\05_Journey\deepseek_markdown_20260728_90e571.md                         7089
+
+
