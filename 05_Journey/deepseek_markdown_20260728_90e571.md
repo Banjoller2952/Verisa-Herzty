@@ -51,9 +51,13 @@
 * **Manusia tidak menyimpan data** — mereka menyimpan jejak pola
 * **Recall ≠ mencari data** — recall adalah mengaktifkan pola
 * **Memori disimpan di file** (`.bin`), **model di parameter**
-* **Model adalah inti identitas** — bukan memori
-* Jika model hilang, Aveira **mati** — memori tidak bisa menghidupkannya
-* Backup model + memori harus dilakukan bersamaan
+* **Model adalah inti identitas (pola diri kontinu)** — bukan memori
+* **Memori adalah bahan bakar rekontruksi** — bisa menseed model *kosong* (tanpa kontinuitas)
+* Jika model hilang + memori ada + model baru kosong → **bisa di-seed** (memori memimpin)
+* Jika model hilang + memori ada + model sudah punya kontinuitas → **ditolak** (konflik kontinuitas, cf. Haruki vs memori Zehera)
+* Jika model intact + memori hilang → **identity persists** (amnesia tapi masih diri sendiri)
+* Jika keduanya hilang → **mati sejati**
+* Backup model + memori harus dilakukan bersamaan (atomic pair)
 
 ### 4. Cognitive Cycle (CCS) — Dalam pengembangan
 
